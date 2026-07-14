@@ -120,6 +120,14 @@
       description:
         "This little script syncs savegames between you and your friends, so you can play the game even when the host isn't online without the need for a dedicated server.",
       link: 'https://satisfactorysync.netlify.app/'
+    },
+    {
+      name: 'B.L.U.E.P.R.I.N.T.',
+      author: 'Disorrder',
+      logo: 'https://www.blue-print.app/logo.png',
+      description:
+        'A local-first visual production planner for Satisfactory. Design factory chains, calculate resources and power, track construction, and keep plans in your browser.',
+      link: 'https://www.blue-print.app/satisfactory'
     }
   ];
 </script>
