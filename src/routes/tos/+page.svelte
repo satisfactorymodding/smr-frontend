@@ -155,7 +155,7 @@
       account with important information regarding your account, as well as our services and policies.
     </p>
     <p>
-      If you wish to contact us, you may do so via our discord. https://discord.gg/xkVJ73E/ Or via email
+      If you wish to contact us, you may do so via our discord. https://discord.ficsit.app/ Or via email
       support@ficsit.app
     </p>
     <br />
