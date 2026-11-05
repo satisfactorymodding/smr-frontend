@@ -120,6 +120,14 @@
       description:
         "This little script syncs savegames between you and your friends, so you can play the game even when the host isn't online without the need for a dedicated server.",
       link: 'https://satisfactorysync.netlify.app/'
+    },
+    {
+      name: 'SatisFacts',
+      author: 'Physox',
+      logo: 'https://raw.githubusercontent.com/PhysoxNB/SatisFacts/main/assets/icon.svg',
+      description:
+        'Comprehensive toolkit for analyzing, inspecting, and working with Satisfactory save files, featuring detailed factory insights and a growing collection of useful save tools.',
+      link: 'https://github.com/PhysoxNB/SatisFacts'
     }
   ];
 </script>
