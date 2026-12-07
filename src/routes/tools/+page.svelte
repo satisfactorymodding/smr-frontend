@@ -3,7 +3,7 @@
   import ToolCard from '$lib/components/tools/ToolCard.svelte';
   import MetaDescriptors from '$lib/components/utils/MetaDescriptors.svelte';
 
-  // cspell:ignore SatisGraphtory tehalexf thinkaliker Moritz Vojtak
+  // cspell:ignore SatisGraphtory tehalexf thinkaliker Moritz Vojtak Satisplaner Silviu Andrei
   const tools: Tool[] = [
     {
       name: 'Satisfactory Interactive Map',
@@ -120,6 +120,14 @@
       description:
         "This little script syncs savegames between you and your friends, so you can play the game even when the host isn't online without the need for a dedicated server.",
       link: 'https://satisfactorysync.netlify.app/'
+    },
+    {
+      name: 'Satisplaner',
+      author: 'Silviu Andrei',
+      logo: 'https://satisplaner.com/icon-512.png',
+      description:
+        'Free web production planner for Satisfactory 1.2: plans a whole multi-target project (alternate recipes and power generation included), splits it into factories automatically and books specific resource nodes on the world map for each factory. No account or download.',
+      link: 'https://satisplaner.com/'
     }
   ];
 </script>
