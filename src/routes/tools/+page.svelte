@@ -3,7 +3,7 @@
   import ToolCard from '$lib/components/tools/ToolCard.svelte';
   import MetaDescriptors from '$lib/components/utils/MetaDescriptors.svelte';
 
-  // cspell:ignore SatisGraphtory tehalexf thinkaliker Moritz Vojtak
+  // cspell:ignore SatisGraphtory tehalexf thinkaliker Moritz Vojtak douwekoot Satiscope
   const tools: Tool[] = [
     {
       name: 'Satisfactory Interactive Map',
@@ -120,6 +120,14 @@
       description:
         "This little script syncs savegames between you and your friends, so you can play the game even when the host isn't online without the need for a dedicated server.",
       link: 'https://satisfactorysync.netlify.app/'
+    },
+    {
+      name: 'Satiscope',
+      author: 'douwekoot',
+      logo: 'https://raw.githubusercontent.com/douwekoot/Satiscope/main/electron/icon.png',
+      description:
+        'A local Satisfactory companion for Windows. It reads live factory data through Ficsit Remote Monitoring and falls back to your newest save file when the game is not running.',
+      link: 'https://satiscope.app/'
     }
   ];
 </script>
